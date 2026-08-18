@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Calculator by Vivek Dwivedi">
+    <title>Calculator | Vivek Dwivedi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <!-- Header -->
+        <div class="calculator-header">
+            <div class="brand">
+                <div class="brand-logo">VD</div>
+                <div>
+                    <h2>Calculator</h2>
+                    <span>Vivek Dwivedi</span>
+                </div>
+            </div>
+
+            <div class="status">
+                <span></span> READY
+            </div>
+        </div>
+
+        <!-- Display -->
+        <div class="display-box">
+            <div id="history"></div>
+            <input type="text" id="display" value="0" readonly title="Calculator display" aria-label="Calculator display">
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button class="danger" onclick="clearDisplay()">AC</button>
+            <button class="utility" onclick="percentage()">%</button>
+            <button class="utility" onclick="deleteLast()">⌫</button>
+            <button class="operator" onclick="press('/')">÷</button>
+
+            <button onclick="press('7')">7</button>
+            <button onclick="press('8')">8</button>
+            <button onclick="press('9')">9</button>
+            <button class="operator" onclick="press('*')">×</button>
+
+            <button onclick="press('4')">4</button>
+            <button onclick="press('5')">5</button>
+            <button onclick="press('6')">6</button>
+            <button class="operator" onclick="press('-')">−</button>
+
+            <button onclick="press('1')">1</button>
+            <button onclick="press('2')">2</button>
+            <button onclick="press('3')">3</button>
+            <button class="operator" onclick="press('+')">+</button>
+
+            <button onclick="press('00')">00</button>
+            <button onclick="press('0')">0</button>
+            <button onclick="press('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
+
+        <p class="keyboard-hint">
+            Keyboard supported • Enter = Calculate • Esc = Clear • Backspace = Delete
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
